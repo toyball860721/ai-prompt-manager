@@ -1,0 +1,8 @@
+ICON_PLACEHOLDER: 128x128 PNG needed
+Generate using:
+1. https://www.canva.com/ (free)
+2. Size: 128x128px  
+3. Background: Purple gradient (#667eea to #764ba2)
+4. Text: AI or robot emoji
+5. Export as PNG
+Save as: icon128.png
